@@ -25,6 +25,7 @@
 "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/": [{"name":"Volant Manticore","kind":"group"},{"name":"MuddyWater","kind":"group","id":"G0069"},{"name":"KuboShell","kind":"malware"}],
 "https://safedep.io/blog/agentic-pentesting-supply-chain-gap": [{"name":"ARTEX","kind":"tool","id":"S9069"},{"name":"ScreenConnect","kind":"tool","id":"S0591"}],
 "https://safedep.io/blog/artex-in-the-wild": [{"name":"ARTEX","kind":"tool","id":"S9069"}],
+"https://safedep.io/blog/ci-secret-theft-spree": [{"name":"ARTEX","kind":"tool","id":"S9069"}],
 "https://safedep.io/blog/dagster-pypi-compromise": [{"name":"ARTEX","kind":"tool","id":"S9069"}],
 "https://safedep.io/blog/github-account-farm-fake-developer-history": [{"name":"Epsilon Stealer","kind":"malware"}],
 "https://safedep.io/blog/juju-ci-secrets-leak-jujubot": [{"name":"ARTEX","kind":"tool","id":"S9069"}],

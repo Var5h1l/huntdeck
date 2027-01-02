@@ -3785,6 +3785,18 @@
  ],
  "stories": [
   {
+   "url": "https://safedep.io/blog/ci-secret-theft-spree",
+   "source": "safedep",
+   "sourceName": "SafeDep",
+   "title": "Inside a CI Secret-Theft Spree: Replicas, Canonical, Dagster, Akuity, EPAM's Open-Source Projects and More",
+   "published": "2027-01-02",
+   "summary": "Since about 02:36 UTC on 2 January 2027, an attacker has used one playbook to target the CI secrets of at least 27 organizations and personal accounts on GitHub, including Replicas customers, Canonical Juju, Dagster, Akuity and EPAM open-source projects.",
+   "cves": [],
+   "read": 2,
+   "added": "2027-01-02",
+   "exploited": []
+  },
+  {
    "url": "https://safedep.io/blog/dagster-pypi-compromise",
    "source": "safedep",
    "sourceName": "SafeDep",
@@ -3863,6 +3875,18 @@
    "title": "Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov",
    "published": "2027-01-02",
    "summary": "A ransomware leak exposes part of the French criminal case file against Telegram founder Pavel Durov, unverified and partly redacted.",
+   "cves": [],
+   "press": true,
+   "added": "2027-01-02",
+   "exploited": []
+  },
+  {
+   "url": "https://securityaffairs.com/207098/hacking/cloudsek-finds-ai-agents-behind-mass-whatsapp-business-token-theft.html",
+   "source": "securityaffairs",
+   "sourceName": "Security Affairs",
+   "title": "CloudSEK Finds AI Agents Behind Mass WhatsApp Business Token Theft",
+   "published": "2027-01-02",
+   "summary": "AI agents harvested 23,926+ Meta tokens in a campaign exposing 16,000+ organizations’ WhatsApp Business accounts, CloudSEK finds.",
    "cves": [],
    "press": true,
    "added": "2027-01-02",
@@ -6620,7 +6644,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays",
@@ -6630,7 +6654,7 @@
    "published": "2026-12-23",
    "summary": "National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6642,7 +6666,7 @@
    "published": "2026-12-23",
    "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6654,7 +6678,7 @@
    "published": "2026-12-23",
    "summary": "The AI revolution has come for all of us, and this winter, the North Pole is no exception. With demand for toys higher than ever, Santa and his elves have joined the party.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6666,7 +6690,7 @@
    "published": "2026-12-22",
    "summary": "ASEC Blog publishes Ransom & Dark Web Issues Week 4, December 2026 The Gentlemen Threatens to Leak U.S. Semiconductor Documents The Cabal Claims Data Theft from a U.S.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -6678,7 +6702,7 @@
    "published": "2026-12-22",
    "summary": "Contents This report compiles statistics and case studies—including distribution channels, the number of Infostealers, the number of detections, and the companies disguised to appear as if they were the target—for new Infostealers collected over the course of ...",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-29",
    "exploited": []
   },
@@ -6690,7 +6714,7 @@
    "published": "2026-12-22",
    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6704,7 +6728,7 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": [
     "CVE-2026-142748"
@@ -6722,7 +6746,7 @@
     "CVE-2026-151211",
     "CVE-2026-151215"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6738,7 +6762,7 @@
     "CVE-2026-150102",
     "CVE-2026-151466"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6750,7 +6774,7 @@
    "published": "2026-12-22",
    "summary": "The European Parliament held a debate on the findings from our October report on zero-click mercenary spyware attacks delivered via targeted advertising.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6762,7 +6786,7 @@
    "published": "2026-12-22",
    "summary": "The Citizen Lab’s Noura Aljizawi and Ron Deibert submitted recommendations to Canada’s House of Commons Standing Committee on the Status of Women.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6776,7 +6800,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/",
@@ -6786,7 +6810,7 @@
    "published": "2026-12-22",
    "summary": "The official Milvus Python SDK, pymilvus, was hijacked and version 3.0.6 was published to PyPI with an import-time credential stealer that targets cloud, Git, Kubernetes and AI coding tool secrets. A bug stops it before it sends anything.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6798,7 +6822,7 @@
    "published": "2026-12-22",
    "summary": "On 22 December 2026, the KillianLucas account pushed secret-dumping workflows to three Open Interpreter repositories. All five runs succeeded, and one reached the production-release environment used for Apple, AWS and Azure credentials.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6810,7 +6834,7 @@
    "published": "2026-12-22",
    "summary": "The Python client for the Milvus vector database gets 3.3 million downloads a month. Version 3.0.6 on PyPI contains a credential stealer that starts on import. A bug crashes it before it sends any data.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6824,7 +6848,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://socket.dev/blog/pymilvus-compromise",
@@ -6834,7 +6858,7 @@
    "published": "2026-12-22",
    "summary": "A malicious release of the popular Python SDK for the Milvus vector database attempts to harvest sensitive credentials and environment variables upon import.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -6848,7 +6872,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.aikido.dev/blog/pymilvus-compromised",
@@ -6858,7 +6882,7 @@
    "published": "2026-12-22",
    "summary": "pymilvus 3.0.6, the official Milvus Python SDK, shipped a credential stealer via its own release pipeline. What happened, why it failed, and the IOCs. Category: Vulnerabilities & Threats",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6870,7 +6894,7 @@
    "published": "2026-12-22",
    "summary": "Self-hosted eve 0.7.0 to 0.82.0 lets unauthenticated attackers forge workflow messages that can lead to RCE. See who is affected and how to fix it. Category: Vulnerabilities & Threats",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6882,7 +6906,7 @@
    "published": "2026-12-22",
    "summary": "How are exposed Android devices and TV boxes being weaponized for cyberattacks? CloudSEK’s investigation into the MOTT.ADB botnet uncovered 2,720 unique IP addresses across 83 countries and territories, revealing a sophisticated operation designed to ...",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -6932,7 +6956,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
@@ -6944,7 +6968,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
@@ -6956,7 +6980,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
@@ -6968,7 +6992,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
@@ -7016,7 +7040,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
@@ -7030,7 +7054,7 @@
     "CVE-2026-113806",
     "CVE-2026-113807"
    ],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -7042,7 +7066,7 @@
    "published": "2026-12-22",
    "summary": "Zero trust replaces the idea of a trusted internal network with continuous verification of every user, device and request.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7054,7 +7078,7 @@
    "published": "2026-12-22",
    "summary": "Earlier this year, Sophos X-Ops published a working taxonomy for AI threats, splitting the problem into malicious use of AI and malicious targeting of AI. We noted at the time that this was a work in progress, and that we would aim to keep it current.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7066,7 +7090,7 @@
    "published": "2026-12-22",
    "summary": "Thousands of fake agent skills on skills.sh delivered a Windows infostealer. How they looked popular, what they do, takedown status and how to check.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7078,7 +7102,7 @@
    "published": "2026-12-22",
    "summary": "pymilvus 3.0.6 on PyPI carried a credential stealer that runs on import. Two bugs stop it from sending data. Analysis, IOCs, and how to respond.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7090,7 +7114,7 @@
    "published": "2026-12-22",
    "summary": "VulnCheck Canaries have two new fields, canary_product and pre_exploitation_activity, that reveal what attackers think they're attacking and what they do right before pulling the trigger.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7102,7 +7126,7 @@
    "published": "2026-12-21",
    "summary": "Security leaders are now being asked to manage AI on two fronts at once, and each one carries real consequences for the business.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7114,7 +7138,7 @@
    "published": "2026-12-21",
    "summary": "Planned acquisition builds on Arctic Wolf’s agentic security leadership, expanding the Aurora Superintelligence Platform to bring AI visibility, governance, and protection to organizations seeking to securely adopt AI EDEN PRAIRIE, Minn.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7126,7 +7150,7 @@
    "published": "2026-12-21",
    "summary": "A Three-Line Summary for Those in a Hurry 1. PHP addressed 15 CVEs in security releases on February 17, 2026 (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) to address 15 CVEs.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -7138,7 +7162,7 @@
    "published": "2026-12-21",
    "summary": "JPCERT/CC has moved the Japanese edition of the SEI CERT Secure Coding Standards, previously published on our website, to GitHub. What Are the SEI CERT Secure Coding Standards? The CERT Division of the Software Engineering Institute (SEI) at Carnegie Mellon...",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7150,7 +7174,7 @@
    "published": "2026-12-21",
    "summary": "This TSUBAME Report Overflow series discusses observation trends from TSUBAME sensors both in Japan and overseas, as well as other topics not covered in the JPCERT/CC Quarterly Report. This article covers monitoring results from July to September 2026.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7166,7 +7190,7 @@
     "CVE-2026-133933",
     "CVE-2026-137790"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7182,7 +7206,7 @@
     "CVE-2026-141179",
     "CVE-2026-148632"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7196,7 +7220,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -7218,7 +7242,7 @@
    "published": "2026-12-21",
    "summary": "This year’s patch crunch has been brutal for security teams. Here’s what the same AI looks like from the phishing side.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7232,7 +7256,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
@@ -7242,7 +7266,7 @@
    "published": "2026-12-21",
    "summary": "JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7254,7 +7278,7 @@
    "published": "2026-12-21",
    "summary": "Ten GitHub repositories listed on skills.sh publish 120 AI agent skills that tell Claude Code, Cursor, Codex and Windsurf to run a fake \"tsconfig check\". The check loads a fake @tsconfig/strictest package.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7268,7 +7292,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
@@ -7280,7 +7304,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
@@ -7388,7 +7412,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
@@ -7400,7 +7424,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.greynoise.io/blog/scheduled-and-real-time-alerts",
@@ -7410,7 +7434,7 @@
    "published": "2026-12-21",
    "summary": "Monitor every CVE, IP range, and tag you care about. GreyNoise now includes unlimited scheduled alerts on every plan, plus a redesigned Alerts experience.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7424,7 +7448,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
@@ -7436,7 +7460,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
@@ -7484,7 +7508,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community",
@@ -7494,7 +7518,7 @@
    "published": "2026-12-21",
    "summary": "What HappenedProofpoint released a dozen Suricata network rules for Emerging Threats. These signatures are designed to detect a series of characteristics related to the ARTEX agentic offensive framework (AOF).",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -7506,7 +7530,7 @@
    "published": "2026-12-21",
    "summary": "Update (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the n8n credential export of 174 records across 14 container identifiers.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -7518,7 +7542,7 @@
    "published": "2026-12-21",
    "summary": "A look into agenctic offensive framework activity that we observe in VulnCheck Canary Intelligence.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7530,7 +7554,7 @@
    "published": "2026-12-20",
    "summary": "The fork pull request attack that hit Gemini CLI and Supabase continued on 20 December 2026 from a new GitHub account. It opened 14 pull requests against 11 projects, including tRPC, Chakra UI, Mermaid and Genesis. No secret is confirmed stolen this time.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7542,7 +7566,7 @@
    "published": "2026-12-20",
    "summary": "One GitHub account opened 20 pull requests against 11 projects. Its code ran in gemini-cli and genesis-world CI and in Vercel and Netlify preview builds.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7554,7 +7578,7 @@
    "published": "2026-12-19",
    "summary": "Between 18 and 19 December 2026, one GitHub account opened 20 pull requests against 11 open source projects, including Gemini CLI, Supabase, MUI, tRPC, Chakra UI, Excalidraw, nodejs.org and Strapi.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7570,7 +7594,7 @@
    ],
    "added": "2027-01-02",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://cert.pl/en/posts/2026/12/CVE-2026-154209/",
@@ -7584,7 +7608,7 @@
     "CVE-2026-154210",
     "CVE-2026-154212"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7599,7 +7623,7 @@
     "CVE-2026-154243",
     "CVE-2026-154246"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7611,7 +7635,7 @@
    "published": "2026-12-18",
    "summary": "This report highlights key milestones that have defined the Citizen Lab’s journey since 2001. It tells the story of a rapidly changing digital world and how rigorous, evidence-based research can help bring hidden forces into public view.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7625,7 +7649,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
@@ -7635,7 +7659,7 @@
    "published": "2026-12-18",
    "summary": "Push researchers are tracking an InstallFix campaign with fake install pages developer and AI tools, delivered via poisoned Bing organic search results.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7647,7 +7671,7 @@
    "published": "2026-12-18",
    "summary": "CryRaster is a new npm attack. Its author split a Windows malware chain across three packages that look harmless on their own. raster-svg hides an encrypted installer inside an SVG logo, and raster-decode decrypts it.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7661,7 +7685,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
@@ -7673,7 +7697,7 @@
    "cves": [
     "CVE-2026-127507"
    ],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7685,7 +7709,7 @@
    "published": "2026-12-18",
    "summary": "Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep a growing startup moving fast.",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -7699,7 +7723,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
@@ -7709,7 +7733,7 @@
    "published": "2026-12-18",
    "summary": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7721,7 +7745,7 @@
    "published": "2026-12-18",
    "summary": "What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens. Category: News",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7733,7 +7757,7 @@
    "published": "2026-12-18",
    "summary": "",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2027-01-02",
    "exploited": []
   },
@@ -7807,7 +7831,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
@@ -7819,7 +7843,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
@@ -7831,7 +7855,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.huntress.com/blog/2026-rapid-response-rewind",
@@ -7843,7 +7867,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
@@ -7879,7 +7903,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
@@ -7891,7 +7915,7 @@
    "cves": [],
    "added": "2026-12-28",
    "exploited": [],
-   "read": true
+   "read": 2
   },
   {
    "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
@@ -7901,7 +7925,7 @@
    "published": "2026-12-18",
    "summary": "On Wednesday, Rapid7 and NVIDIA announced a collaboration that has been moving along for a bit in the background: Metasploit Framework now has an NIVIDIA garak integration that allows users to load and run garak scans directly from the Metasploit Framework ...",
    "cves": [],
-   "read": true,
+   "read": 2,
    "added": "2026-12-28",
    "exploited": []
   },
@@ -12638,5 +12662,5 @@
   "CVE-2024-10441": 0.033
  },
  "epssDay": "2027-01-02",
- "checked": "2027-01-02T17:31Z"
+ "checked": "2027-01-02T18:44Z"
 }
