@@ -5,6 +5,7 @@
 - Every story has its own page: what happened, the articles, hunts, public queries that fit, commands, file and package names, addresses, and where to start when there is no query yet.
 - Today opens with a story from today or yesterday. An older one leads only when nothing recent gives you something to hunt for.
 - On Today, the stories of the day are cards with a color and a sign for each subject, and the week in short is a board of blocks.
+- Hunts from HEARTH have a short title. Before, some filled a whole phone screen.
 - Commands that an article gives its readers to check their own systems are shown as checks. Before, some of them counted as attacker commands.
 - Feeds are read more often, and Today says when that last happened, in your own time. A new list shows everything published that day.
 - All news by subject: two weeks of exploited flaws, breaches, campaigns, arrests and research on one page, with a search.

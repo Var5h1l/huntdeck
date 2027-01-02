@@ -35,6 +35,19 @@ export function code(value: string, max = 110): string {
   return `${fence}${pad}${short}${pad}${fence}`
 }
 
+/**
+ * A title from a text that has none: its first sentence. A long one ends where a
+ * clause does, or else between two words, and dots show that something is missing.
+ */
+export function titleFrom(value: string, max = 110): string {
+  const plain = value.replace(/[`*]/g, '').replace(/\s+/g, ' ').trim()
+  const sentence = /^.{20,}?[.?](?=\s+["'(]?[A-Z]|$)/.exec(plain)?.[0].replace(/\.$/, '') ?? plain
+  if (sentence.length <= max) return sentence
+  const start = sentence.slice(0, max - 3)
+  const clause = [...start.matchAll(/\s+[\u2013\u2014-]\s+|[,;:]\s+/g)].map(mark => mark.index).filter(at => at >= max / 2).at(-1)
+  return `${start.slice(0, clause ?? Math.max(start.lastIndexOf(' '), 1)).trimEnd()} ...`
+}
+
 export const cell = (value: string): string => value.replace(/\|/g, '\\|').replace(/\s+/g, ' ')
 
 export const linkText = (value: string): string => value.replace(/([[\]])/g, '\\$1').replace(/</g, '&lt;')

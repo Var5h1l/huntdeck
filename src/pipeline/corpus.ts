@@ -5,6 +5,7 @@ import path from 'node:path'
 import { promisify } from 'node:util'
 import { parse as parseToml } from 'smol-toml'
 import { parse as parseYaml, parseAllDocuments } from 'yaml'
+import { titleFrom } from '../editorial/words.ts'
 import { compileKql } from '../engine/kql.ts'
 import type { Published } from '../engine/published.ts'
 import { compileRule } from '../engine/sigma.ts'
@@ -264,7 +265,8 @@ async function hearthReferences(root: string): Promise<Reference[]> {
       out.push({
         source: 'hearth',
         type: 'hunt',
-        title: `${doc.id}: ${String(doc.hypothesis).replace(/\s+/g, ' ').trim()}`,
+        // HEARTH has no titles, and a hypothesis can be a page long.
+        title: `${doc.id}: ${titleFrom(String(doc.hypothesis))}`,
         url: `https://github.com/THORCollective/HEARTH/blob/main/${folder}/${path.basename(file)}`,
         techniques: unique([doc.techniques ?? []].flat().map(String)),
         terms: `${doc.hypothesis} ${body}`.toLowerCase(),
