@@ -6,7 +6,7 @@ import type { Artifact, RuleHit, Verdict } from '../src/engine/types.ts'
 import { loadAttack, loadHunts, loadKnowledge } from '../src/pipeline/knowledge.ts'
 import { missedByProgram, nearest, slug } from '../src/site/views.ts'
 import type { Behaviour } from '../src/pipeline/ledger.ts'
-import { age } from '../src/editorial/words.ts'
+import { age, titleFrom } from '../src/editorial/words.ts'
 import { commandRow, resultCard, summary, wants } from '../src/site/result.ts'
 
 const hostile = '<img src=x onerror=alert(1)>"\''
@@ -76,4 +76,12 @@ test('the nearest rule is named only when it is close, and is escaped', () => {
 
 test('ages read in words', () => {
   assert.deepEqual(['2026-12-27', '2026-12-26', '2026-10-01', '2025-12-27', '2021-10-18'].map(day => age(day, '2026-12-27')), ['today', '1 day ago', '2 months ago', '12 months ago', '5 years ago'])
+})
+
+test('a hypothesis of a whole page becomes one short line', () => {
+  assert.equal(titleFrom('An adversary is attempting to brute force the admin account.'), 'An adversary is attempting to brute force the admin account')
+  assert.equal(titleFrom('A loader starts `winver.exe` as a debug target. It then clones a handle.'), 'A loader starts winver.exe as a debug target')
+  assert.equal(titleFrom('The operator did not fight the sensor on the endpoint at all - they looked up where it was missing and worked there instead, on hosts that nobody had enrolled. More.'), 'The operator did not fight the sensor on the endpoint at all ...')
+  const long = titleFrom('word '.repeat(400))
+  assert.ok(long.length <= 110 && long.endsWith('word ...'), long)
 })
